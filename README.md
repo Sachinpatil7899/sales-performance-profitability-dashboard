@@ -1,3 +1,5 @@
+![Sales Performance Dashboard](./Dashboard_Preview.png)
+
 # 📊 Sales Performance & Profitability Dashboard
 
 An interactive sales analytics dashboard developed using Microsoft Excel to analyze business performance, regional sales trends, product performance, and profitability.
